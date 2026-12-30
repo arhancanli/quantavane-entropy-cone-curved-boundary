@@ -29,3 +29,5 @@ jobs:
         run: ./run_and_check.sh python3 third.py
       - name: Corner value of the third coefficient, floating point, with controls
         run: ./run_and_check.sh python3 corner3.py
+      - name: Distant profiles, identities exact, integrals floating point, with controls
+        run: ./run_and_check.sh python3 distant.py
