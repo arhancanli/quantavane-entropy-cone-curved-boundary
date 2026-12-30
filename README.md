@@ -1,8 +1,8 @@
 # A curved bound for holographic entropies: static states and thin lenses near one light plane
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
-This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. It is not about all time-dependent states. For D = 4 the entropies of the lenses are those of the formula of Hubeny, Rangamani and Takayanagi. For D ≥ 5 they are the least areas in a class of extremal surfaces.
+This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. Version 1.2 adds thin lenses at the next order and around other regions. It is not about all time-dependent states. For D = 4 the entropies of the lenses near one light plane are those of the formula of Hubeny, Rangamani and Takayanagi (HRT). For D ≥ 5 they are the least areas in a class of extremal surfaces.
 
 ## The bound
 For five boundary regions A, B, C, D, E write
@@ -17,32 +17,43 @@ Static states obey x_E ≤ x₁ + x₂ + y. Some thin lenses, displaced almost a
 
 The reason is a triangle inequality. For thin lenses the numbers x are squared lengths of vectors, the shears of extremal surfaces, and the vector of x_E is the sum of two of the others minus the third.
 
+## Added in version 1.2
+- **Theorems 9 and 11 (AdS₄).** In the limit of fine teeth with common profiles f, g ≥ 0 the bound is an equality at leading order. There the area is a function A(w) = a₁w − a₂w² + a₃w³ − … of the product w of the two displacements. We prove a₃ > 0 for all such profiles, with an exact formula for a₃. So the bound holds strictly for fine teeth, at small displacements that do not depend on the width of the teeth, for the areas of the extremal surfaces next to the light plane. For a corner a₃ = (1/6π)(1/30 + 5/(16π²) + 111/(64π⁴)) = 0.0043927.
+- **Theorem 13 and Corollary 14.** Take any region with a unique, smooth, nondegenerate HRT surface in a classical bulk with R_ab lᵃlᵇ ≥ 0 for all null vectors l. If the expansion is regular at the edge, thin lenses at displacement δ obey the bound up to an error Cδ⁵. The static inequality can fail there at order δ⁴ only at a totally geodesic component without energy along light rays.
+
 ## What was known
 - The criterion 1/l₁ + 1/l₂ + 1/l₃ ≤ 1 for fixed weights is Theorem 5 of our [paper of 24 December 2026](https://github.com/arhancanli/quantavane-hrt-inequality-map). There the admissible displacement depends on the weights. One displacement for all weights, the exact cone and the dual statement are what this paper adds.
 - Non-linear inequalities for the entropies of regions of a two-dimensional conformal field theory with a holographic dual: E. Brown, N. Bao and S. Nezami ([arXiv:1508.05441](https://arxiv.org/abs/1508.05441)).
 - That the static entropies of a fixed number of regions form a polyhedral cone is a theorem of N. Bao, S. Nezami, H. Ooguri, B. Stoica, J. Sully and M. Walter ([arXiv:1505.07839](https://arxiv.org/abs/1505.07839)).
 - The square of the shear: N. Bao and C. Ferko ([arXiv:2608.25287](https://arxiv.org/abs/2608.25287), eqs. 3.53 and 3.54, without the word shear) for a displacement common to all regions; for different displacements our papers of December 2026 and, independently, H. Ennoura ([arXiv:2612.41508](https://arxiv.org/abs/2612.41508)) and X.-X. Ju and E. Root ([arXiv:2612.46673](https://arxiv.org/abs/2612.46673)). Ennoura also showed that x₁, x₂ and y alone do not bound x_E, and has all five numbers for one example, which is one of the curved rays.
 - Interlaced teeth, which reach the boundary of the cone, stand in E. Root's [public repository](https://github.com/eli-root/rt-hrt-4d-counterexample).
+- Nesting of entanglement wedges: A. Wall ([arXiv:1211.3494](https://arxiv.org/abs/1211.3494)). The equations for small deviations of extremal surfaces and maximum principles for them: N. Engelhardt and S. Fischetti ([arXiv:1904.08423](https://arxiv.org/abs/1904.08423)). The dependence of the vacuum entropy on the shape, near planes and spheres and to second order: T. Faulkner, R. Leigh and O. Parrikar ([arXiv:1511.05179](https://arxiv.org/abs/1511.05179)) and others cited in the paper.
+- The corner function, and the bound for corners with fine teeth: our [paper on corners](https://github.com/arhancanli/quantavane-null-corner-entropy).
 
 The search for earlier work was limited; Section 1.2 says what was looked at. We make no claim of priority.
 
 ## What is open
 - Whether the bound holds for regions of finite size in time-dependent states. We have no proof and no counterexample. Strong subadditivity and monogamy do not give it.
-- Whether the cone of all entropies of the Hubeny–Rangamani–Takayanagi formula is polyhedral. If the bound holds for all of them, that cone is not polyhedral. If it fails, this slice decides nothing.
-- For D ≥ 5 the entropies are the least areas in a class of extremal surfaces; the maximin form is not treated.
+- Whether the cone of all HRT entropies is polyhedral. If the bound holds for all of them, that cone is not polyhedral. If it fails, this slice decides nothing.
+- For common profiles in AdS₄: A''' ≥ 0 at finite displacements, and a₁a₃ ≥ a₂². The case where A and D have different profiles and the leading order is an equality. Whether the extremal surfaces of very fine teeth at a fixed displacement are the HRT surfaces.
+- For D ≥ 5 the entropies near one light plane are the least areas in a class of extremal surfaces; the maximin form is not treated.
 
 ## Programs
-The proofs do not use a computer. The programs do not test Theorem 1; `lens.py` starts from the shear formula.
+The proofs do not use a computer. The programs do not test Theorem 1, Theorem 11 or Section 8; `lens.py` starts from the shear formula.
 
 - `programs/rays.py` (Python 3.9 or newer, no packages): integers and fractions only. Star graphs for the rays, a contraction map for the static inequality, the decomposition of points of the cone, the dual statement on a grid of weights, and the vector that obeys strong subadditivity and monogamy but not the bound.
 - `programs/lens.py` (numpy; under a minute): floating point. Interlaced teeth in AdS₄ with up to 1024 periods and a shrinking cluster. The approach to the limit is slow: the ratio of the two sides of the bound is 0.40 for 16 periods, 0.63 for 64 and 0.96 for 1024 in the symmetric example.
+- `programs/third.py` (no packages): fractions only. The area density to third order, the divergence identity behind the formula for a₃, a second proof of the pointwise inequality by Bernstein polynomials, and the arithmetic of the proof by hand.
+- `programs/corner3.py` (numpy): floating point. The value of a₃ for the corner, from the corner function and from Theorem 9.
 
-Both contain controls, wrong statements that they have to reject.
+All contain controls, wrong statements that they have to reject.
 
     cd programs
     pip install numpy
     ./run_and_check.sh python3 rays.py
     ./run_and_check.sh python3 lens.py
+    ./run_and_check.sh python3 third.py
+    ./run_and_check.sh python3 corner3.py
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.

@@ -25,3 +25,7 @@ jobs:
         run: ./run_and_check.sh python3 rays.py
       - name: Teeth and cluster of thin lenses, floating point, with controls
         run: ./run_and_check.sh python3 lens.py
+      - name: Third coefficient of the area, exact, with controls
+        run: ./run_and_check.sh python3 third.py
+      - name: Corner value of the third coefficient, floating point, with controls
+        run: ./run_and_check.sh python3 corner3.py
