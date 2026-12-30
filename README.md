@@ -1,6 +1,6 @@
 # A curved bound for holographic entropies: static states and thin lenses near one light plane
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 30 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. It is not about all time-dependent states. For D = 4 the entropies of the lenses are those of the formula of Hubeny, Rangamani and Takayanagi. For D ≥ 5 they are the least areas in a class of extremal surfaces.
 
@@ -19,6 +19,7 @@ The reason is a triangle inequality. For thin lenses the numbers x are squared l
 
 ## What was known
 - The criterion 1/l₁ + 1/l₂ + 1/l₃ ≤ 1 for fixed weights is Theorem 5 of our [paper of 24 December 2026](https://github.com/arhancanli/quantavane-hrt-inequality-map). There the admissible displacement depends on the weights. One displacement for all weights, the exact cone and the dual statement are what this paper adds.
+- Non-linear inequalities for the entropies of regions of a two-dimensional conformal field theory with a holographic dual: E. Brown, N. Bao and S. Nezami ([arXiv:1508.05441](https://arxiv.org/abs/1508.05441)).
 - That the static entropies of a fixed number of regions form a polyhedral cone is a theorem of N. Bao, S. Nezami, H. Ooguri, B. Stoica, J. Sully and M. Walter ([arXiv:1505.07839](https://arxiv.org/abs/1505.07839)).
 - The square of the shear: N. Bao and C. Ferko ([arXiv:2608.25287](https://arxiv.org/abs/2608.25287), eqs. 3.53 and 3.54, without the word shear) for a displacement common to all regions; for different displacements our papers of December 2026 and, independently, H. Ennoura ([arXiv:2612.41508](https://arxiv.org/abs/2612.41508)) and X.-X. Ju and E. Root ([arXiv:2612.46673](https://arxiv.org/abs/2612.46673)). Ennoura also showed that x₁, x₂ and y alone do not bound x_E, and has all five numbers for one example, which is one of the curved rays.
 - Interlaced teeth, which reach the boundary of the cone, stand in E. Root's [public repository](https://github.com/eli-root/rt-hrt-4d-counterexample).
