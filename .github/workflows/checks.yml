@@ -31,3 +31,29 @@ jobs:
         run: ./run_and_check.sh python3 corner3.py
       - name: Distant profiles, identities exact, integrals floating point, with controls
         run: ./run_and_check.sh python3 distant.py
+      - name: Near and interlaced profiles, identities exact, integrals floating point, with controls
+        run: ./run_and_check.sh python3 near.py
+  lemma:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 python-flint==0.9.0
+      - run: sudo apt-get update && sudo apt-get install -y libopenblas-dev
+      - name: Lemma of Section 10, enclosures, with two false statements that must not be accepted
+        run: ./run_and_check.sh python3 interval.py
+      - name: The same lemma, second program
+        run: |
+          g++ -O2 -ffp-contract=off interval2.cpp -o interval2 -lopenblas
+          ./run_and_check.sh ./interval2
+      - name: Control, the false constant 1/2 is not accepted by the second program
+        run: |
+          if ./interval2 0.5 180 700 5 9 9 6 4 > control.txt; then cat control.txt; exit 1; fi
+          grep -qx 'RESULT FAILED' control.txt

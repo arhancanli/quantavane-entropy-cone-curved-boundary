@@ -1,8 +1,8 @@
 # A curved bound for holographic entropies: static states and thin lenses near one light plane
 
-**Arhan Canli** (Quantavane). Preprint, version 1.4, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.5, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
-This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. Version 1.2 added thin lenses at the next order and around other regions. Version 1.3 adds different, distant profiles at the next order. The paper is not about all time-dependent states. For D = 4 the entropies of the lenses near one light plane are those of the formula of Hubeny, Rangamani and Takayanagi (HRT). For D ≥ 5 they are the least areas in a class of extremal surfaces.
+This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. Version 1.2 added thin lenses at the next order and around other regions. Version 1.3 adds different, distant profiles at the next order, version 1.5 some near ones. The paper is not about all time-dependent states. For D = 4 the entropies of the lenses near one light plane are those of the formula of Hubeny, Rangamani and Takayanagi (HRT). For D ≥ 5 they are the least areas in a class of extremal surfaces.
 
 ## The bound
 For five boundary regions A, B, C, D, E write
@@ -28,10 +28,24 @@ Section 9 is new. All theorems of version 1.2 keep their numbers.
 - **Theorem 16.** Now the regions A and D have different profiles g₁, g₂ ≥ 0. Let f ≥ 0 have its support in an interval, and let g₁ and g₂ vanish at all points closer than 32 half lengths to its centre. Then the mixed third coefficient a₃(g₁, g₁, g₂) is positive, whatever the shape of f is. With 200 in the place of 32 and g₁ = g₂ also a₁a₃ > a₂².
 - **Theorem 17.** So the bound holds strictly for fine teeth also if A and D have different distant profiles. As in Theorem 11 this is about the areas of the extremal surfaces next to the light plane.
 
-This answers two questions of version 1.2 for distant profiles only. For profiles near to the support of f, or interlaced with it, they stay open.
+This answers two questions of version 1.2 for distant profiles only. For profiles near to the support of f, or interlaced with it, see version 1.5.
+
+## Added in version 1.5
+Section 10 is new. Sections 1 to 9 and their theorems keep their numbers.
+
+*What the next order is.* For fine teeth the two sides of the bound agree at leading order. So the first correction decides which side is larger. It decides for the bound if the mixed third coefficients a₃(g₁, g₁, g₂) and a₃(g₁, g₂, g₂) of the area are positive, where g₁, g₂ are the profiles of A and D, and f is the common profile of B and C. If g₁ and g₂ are near to the support of f, this is open in general. All statements are about areas of extremal surfaces next to the light plane, in AdS₄.
+
+- **Proposition 18.** If g₁ has both signs, a₃(g₁, g₁, g₂) can be negative. The profile of a region has one sign, so this is no statement about entropies. It says that a proof has to use g₁ ≥ 0.
+- **Theorem 19 (computer-assisted).** Let f be the quadratic profile (y − p₁)(p₂ − y) of an interval. Then a₁(g₂) a₃(g₁, g₁, g₂) ≥ (7/15) a₂(g₁, g₂)² for all g₁, g₂ ≥ 0 outside the interval: near, interlaced or overlapping. With 2/5 in the place of 7/15 the same holds for smooth f close to this one; how close depends on the distance of g₁ and g₂ from the interval, and we have no number for it. The proof is by hand up to one explicit inequality with two real variables, which two programs prove.
+- **Theorem 21.** For every f both signs are right if A and D consist of n strips, each shorter than exp(−Cn). C depends on f and on the set where the strips may lie, and we do not compute it. This is weak evidence for general profiles: each strip acts only on itself, and the first sign would be the same for strips with weights of both signs.
+- **Proposition 22.** Unions of groups that are far from each other inherit the signs.
+- **Theorem 23.** The open question is equivalent to a stronger inequality. If a₃(g₁, g₁, g₂) ≥ 0 for all profiles, then it is bounded below by a positive term where a certain function W on the support of f is negative.
+- **Theorem 24.** No integration by parts with the functions that occur gives an integrand that is never negative.
+
+A search in floating point for a counterexample, over 134 divisions of 30 nodes, found none: the lowest value of the quotient that has to be less than 1.04 was 47. An earlier run of 42 divisions is not counted, because its integrals diverge (Section 10.4). The search proves nothing.
 
 ## Changed in version 1.4
-No theorem is new or changed. One question of version 1.3 is answered in a [companion paper](https://github.com/arhancanli/quantavane-matter-entropy-cone): with matter the bound is false for regions of finite size. There are solutions of Einstein gravity with a scalar field, which obey the null and the dominant energy condition, in which x_E is larger than any given multiple of x₁ + x₂ + x₃ + y. For the vacuum the question is open as before. The theorems of this paper on thin lenses, also those around other regions in a fixed state, are not affected.
+No theorem was new or changed. One question of version 1.3 is answered in a [companion paper](https://github.com/arhancanli/quantavane-matter-entropy-cone): with matter the bound is false for regions of finite size. There are solutions of Einstein gravity with a scalar field, which obey the null and the dominant energy condition, in which x_E is larger than any given multiple of x₁ + x₂ + x₃ + y. For the vacuum state the question was left open. A second companion paper, on [pure gravity](https://github.com/arhancanli/quantavane-pure-gravity-entropy-cone), shows that for D ≥ 6 the bound is false also without matter, in a space whose boundary has periodic directions. The theorems of this paper on thin lenses, also those around other regions in a fixed state, are not affected.
 
 ## What was known
 - The criterion 1/l₁ + 1/l₂ + 1/l₃ ≤ 1 for fixed weights is Theorem 5 of our [paper of 24 December 2026](https://github.com/arhancanli/quantavane-hrt-inequality-map). There the admissible displacement depends on the weights. One displacement for all weights, the exact cone and the dual statement are what this paper adds.
@@ -45,31 +59,38 @@ No theorem is new or changed. One question of version 1.3 is answered in a [comp
 The search for earlier work was limited; Section 1.2 says what was looked at. We make no claim of priority.
 
 ## What is open
-- Whether the bound holds for regions of finite size in the vacuum. We have no proof and no counterexample. Strong subadditivity and monogamy do not give it. With matter it is false in general, so a proof has to use the vacuum equations.
-- Whether the cone of all HRT entropies is polyhedral. If the bound holds for all regions in the vacuum, the cone for the vacuum is not polyhedral. With matter the bound fails, the five numbers take all non-negative values up to limits and sums, and Theorem 2 decides nothing ([companion paper](https://github.com/arhancanli/quantavane-matter-entropy-cone)). E. Root has reduced the question for the vacuum of AdS₄ to a [smaller test](https://github.com/eli-root/rt-hrt-cone-polyhedral), which is open too.
+- Whether the bound holds for regions of finite size in the vacuum state. We have no proof and no counterexample. Strong subadditivity and monogamy do not give it. With matter it is false in general. For D ≥ 6 it is also false in pure gravity, for a boundary with periodic directions, so there a proof has to use more than the vacuum equations. For D = 4 and D = 5 without matter it is open.
+- Whether the cone of all HRT entropies is polyhedral. If the bound holds for all regions in the vacuum state, the cone for the vacuum state is not polyhedral. With matter the bound fails, and for D ≥ 6 also without matter. There the five numbers take all non-negative values up to limits and sums, and Theorem 2 decides nothing ([paper on matter](https://github.com/arhancanli/quantavane-matter-entropy-cone), [paper on pure gravity](https://github.com/arhancanli/quantavane-pure-gravity-entropy-cone)). E. Root has reduced the question for the vacuum of AdS₄ to a [smaller test](https://github.com/eli-root/rt-hrt-cone-polyhedral), which is open too.
 - For common profiles in AdS₄: A''' ≥ 0 at finite displacements, and a₁a₃ ≥ a₂² for profiles nearer than 200 half lengths.
-- The case where the leading order is an equality and A and D have different profiles that are near to the support of the profile on the other side or interlaced with it. This is the sign of a₃(g₁, g₁, g₂).
+- The case where the leading order is an equality and A and D have different profiles that are near to the support of the profile on the other side or interlaced with it. This is the sign of a₃(g₁, g₁, g₂). Section 10 settles it for one profile f and the profiles near to it (how near depends on the distance of the other two), for few very short strips, and not in general.
 - Whether the extremal surfaces of very fine teeth at a fixed displacement are the HRT surfaces.
 - For D ≥ 5 the entropies near one light plane are defined in this paper as the least areas in a class of extremal surfaces, and the maximin form is not treated. At small displacements there is only one extremal surface with the given edge, by a theorem of H. Ennoura (Section S8 of the paper cited above) and by the companion paper.
 
 ## Programs
-The proofs do not use a computer. The programs do not test Theorem 1, Theorem 11 or Section 8, and of Theorem 17 only the algebra; `lens.py` starts from the shear formula.
+One lemma, on which Theorem 19 rests, is proved with a computer. The other proofs do not use one. The programs do not test Theorem 1, Theorem 11 or Section 8, of Theorem 17 only the algebra, and of Section 10 neither Proposition 22 nor Step 4 of the proof of Theorem 19 nor Theorem 24, apart from constants; `lens.py` starts from the shear formula.
 
 - `programs/rays.py` (Python 3.9 or newer, no packages): integers and fractions only. Star graphs for the rays, a contraction map for the static inequality, the decomposition of points of the cone, the dual statement on a grid of weights, and the vector that obeys strong subadditivity and monogamy but not the bound.
 - `programs/lens.py` (numpy; under a minute): floating point. Interlaced teeth in AdS₄ with up to 1024 periods and a shrinking cluster. The approach to the limit is slow: the ratio of the two sides of the bound is 0.40 for 16 periods, 0.63 for 64 and 0.96 for 1024 in the symmetric example.
 - `programs/third.py` (no packages): fractions only. The area density to third order, the divergence identity behind the formula for a₃, a second proof, by Bernstein polynomials, that the density in the proof of Theorem 9 is positive, and the arithmetic of the proof by hand.
 - `programs/corner3.py` (numpy): floating point. The value of a₃ for the corner, from the corner function and from Theorem 9.
 - `programs/distant.py` (numpy; under a minute): the formulas of Section 9. Fractions for the identities, floating point for the integrals, the kernels and the numbers 32 and 200.
+- `programs/near.py` (numpy; under a minute): the formulas of Section 10 except the lemma. Fractions for the identities and constants, floating point for narrow strips, for the step behind Theorem 23 and for the lowest value of the search. The search program itself is not included.
+- `programs/interval.py` (numpy and python-flint; 5 to 10 minutes): the proof of the lemma behind Theorem 19, with enclosures. `python3 interval.py quick` proves a weaker constant in two minutes.
+- `programs/interval2.cpp` (C++ and a BLAS library; about 5 minutes): the same lemma a second time, written separately.
 
-All contain controls, wrong statements that they have to reject.
+All contain controls, wrong statements that they have to reject; for `interval2.cpp` the control is the call `./interval2 0.5 180 700 5 9 9 6 4`, which has to end with RESULT FAILED.
 
     cd programs
-    pip install numpy
+    pip install numpy python-flint
     ./run_and_check.sh python3 rays.py
     ./run_and_check.sh python3 lens.py
     ./run_and_check.sh python3 third.py
     ./run_and_check.sh python3 corner3.py
     ./run_and_check.sh python3 distant.py
+    ./run_and_check.sh python3 near.py
+    ./run_and_check.sh python3 interval.py
+    g++ -O2 -ffp-contract=off interval2.cpp -o interval2 -lopenblas
+    ./run_and_check.sh ./interval2
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
