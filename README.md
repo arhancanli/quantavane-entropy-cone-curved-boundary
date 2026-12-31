@@ -1,6 +1,6 @@
 # A curved bound for holographic entropies: static states and thin lenses near one light plane
 
-**Arhan Canli** (Quantavane). Preprint, version 1.3, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.4, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 This paper is about static holographic states, plus thin lenses near one light plane in the vacuum of AdS_D, D ≥ 4. Version 1.2 added thin lenses at the next order and around other regions. Version 1.3 adds different, distant profiles at the next order. The paper is not about all time-dependent states. For D = 4 the entropies of the lenses near one light plane are those of the formula of Hubeny, Rangamani and Takayanagi (HRT). For D ≥ 5 they are the least areas in a class of extremal surfaces.
 
@@ -30,6 +30,9 @@ Section 9 is new. All theorems of version 1.2 keep their numbers.
 
 This answers two questions of version 1.2 for distant profiles only. For profiles near to the support of f, or interlaced with it, they stay open.
 
+## Changed in version 1.4
+No theorem is new or changed. One question of version 1.3 is answered in a [companion paper](https://github.com/arhancanli/quantavane-matter-entropy-cone): with matter the bound is false for regions of finite size. There are solutions of Einstein gravity with a scalar field, which obey the null and the dominant energy condition, in which x_E is larger than any given multiple of x₁ + x₂ + x₃ + y. For the vacuum the question is open as before. The theorems of this paper on thin lenses, also those around other regions in a fixed state, are not affected.
+
 ## What was known
 - The criterion 1/l₁ + 1/l₂ + 1/l₃ ≤ 1 for fixed weights is Theorem 5 of our [paper of 24 December 2026](https://github.com/arhancanli/quantavane-hrt-inequality-map). There the admissible displacement depends on the weights. One displacement for all weights, the exact cone and the dual statement are what this paper adds.
 - Non-linear inequalities for the entropies of regions of a two-dimensional conformal field theory with a holographic dual: E. Brown, N. Bao and S. Nezami ([arXiv:1508.05441](https://arxiv.org/abs/1508.05441)).
@@ -42,12 +45,12 @@ This answers two questions of version 1.2 for distant profiles only. For profile
 The search for earlier work was limited; Section 1.2 says what was looked at. We make no claim of priority.
 
 ## What is open
-- Whether the bound holds for regions of finite size in time-dependent states. We have no proof and no counterexample. Strong subadditivity and monogamy do not give it.
-- Whether the cone of all HRT entropies is polyhedral. If the bound holds for all of them, that cone is not polyhedral. If it fails somewhere, Theorem 2 decides nothing. E. Root has reduced the question for the vacuum of AdS₄ to a [smaller test](https://github.com/eli-root/rt-hrt-cone-polyhedral), which is open too.
+- Whether the bound holds for regions of finite size in the vacuum. We have no proof and no counterexample. Strong subadditivity and monogamy do not give it. With matter it is false in general, so a proof has to use the vacuum equations.
+- Whether the cone of all HRT entropies is polyhedral. If the bound holds for all regions in the vacuum, the cone for the vacuum is not polyhedral. With matter the bound fails, the five numbers take all non-negative values up to limits and sums, and Theorem 2 decides nothing ([companion paper](https://github.com/arhancanli/quantavane-matter-entropy-cone)). E. Root has reduced the question for the vacuum of AdS₄ to a [smaller test](https://github.com/eli-root/rt-hrt-cone-polyhedral), which is open too.
 - For common profiles in AdS₄: A''' ≥ 0 at finite displacements, and a₁a₃ ≥ a₂² for profiles nearer than 200 half lengths.
 - The case where the leading order is an equality and A and D have different profiles that are near to the support of the profile on the other side or interlaced with it. This is the sign of a₃(g₁, g₁, g₂).
 - Whether the extremal surfaces of very fine teeth at a fixed displacement are the HRT surfaces.
-- For D ≥ 5 the entropies near one light plane are the least areas in a class of extremal surfaces; the maximin form is not treated.
+- For D ≥ 5 the entropies near one light plane are defined in this paper as the least areas in a class of extremal surfaces, and the maximin form is not treated. At small displacements there is only one extremal surface with the given edge, by a theorem of H. Ennoura (Section S8 of the paper cited above) and by the companion paper.
 
 ## Programs
 The proofs do not use a computer. The programs do not test Theorem 1, Theorem 11 or Section 8, and of Theorem 17 only the algebra; `lens.py` starts from the shear formula.
